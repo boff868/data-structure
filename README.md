@@ -24,8 +24,6 @@ week4experiement*.c            # Weekly lab exercises
 experiment*_*.c                # Larger experiment tasks
 ```
 
-Some extensionless files are compiled binaries produced from the matching `.c` files.
-
 ## Requirements
 
 - GCC or Clang
@@ -49,3 +47,7 @@ gcc some_file.c -lm -o some_file
 ## Notes
 
 This repository is best understood as a learning archive. Each `.c` file is mostly independent, so start from the source file related to the topic you want to study.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
