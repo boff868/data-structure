@@ -25,7 +25,7 @@ int searchInsert(int* nums, int numsSize, int target) {
     return left;
 }
 
-int main() {
+int main(void) {
 
     int nums1[] = {1, 3, 5, 6};
     int size1 = sizeof(nums1) / sizeof(nums1[0]);

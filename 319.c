@@ -84,7 +84,7 @@ bool checkBrackets(char *expr) {
     return isEmpty(&s);
 }
 
-int main() {
+int main(void) {
     char expr[MAXSIZE];
     
     printf("请输入表达式：");

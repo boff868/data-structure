@@ -18,7 +18,7 @@ int image[ROW][COL] = {
     {1, 1, 1, 1, 1, 1}
 };
 
-void printImage() {
+void printImage(void) {
     for (int i = 0; i < ROW; i++) {
         for (int j = 0; j < COL; j++) {
             printf("%d ", image[i][j]);
@@ -61,7 +61,7 @@ void floodFill(int startX, int startY, int newColor) {
     }
 }
 
-int main() {
+int main(void) {
     int startX = 2, startY = 2;
     int newColor = 2;
 

@@ -3,7 +3,7 @@
 #define MAX_N 105
 #define MAX_D 15
 
-int main() {
+int main(void) {
     int n, d;
     scanf("%d%d", &n, &d);
 

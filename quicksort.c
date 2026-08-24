@@ -7,7 +7,7 @@
 #define MIN_LEN 5
 #define MAX_LEN 14
 
-char *generateRandomString() {
+char *generateRandomString(void) {
     int len = MIN_LEN + rand() % (MAX_LEN - MIN_LEN + 1);
 
     char *str = (char *)malloc((len + 1) * sizeof(char));
@@ -64,7 +64,7 @@ void printArray(char *arr[], int n) {
     }
 }
 
-int main() {
+int main(void) {
     char *arr[N];
 
     srand((unsigned int)time(NULL));

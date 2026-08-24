@@ -22,7 +22,7 @@ BiTree CreateBiNode(char data) {
     return node;
 }
 
-int main() {
+int main(void) {
     BiTree A = CreateBiNode('A');
     BiTree B = CreateBiNode('B');
     BiTree C = CreateBiNode('C');

@@ -20,7 +20,7 @@ int targetX = -1, targetY = -1;
 int dx[4] = {0, 1, 0, -1}; 
 int dy[4] = {1, 0, -1, 0};
 
-void printPath() {
+void printPath(void) {
     printf("输出路径为: ");
     for (int i = 0; i < pathLen; i++) {
         printf("(%d,%d)", pathX[i], pathY[i]);

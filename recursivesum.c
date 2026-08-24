@@ -8,7 +8,7 @@ int Sum(int L[], int n)
     return Sum(L, n - 1) + L[n - 1];
 }
 
-int main()
+int main(void)
 {
     int L[] = {3, 8, 2, 10, 5};
     int n = sizeof(L) / sizeof(L[0]);

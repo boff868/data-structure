@@ -78,7 +78,7 @@ void DestroyList(LinkList L) {
     }
 }
 
-int main() {
+int main(void) {
     int arr1[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
     LinkList L1 = CreateList(arr1, 10);
     printf("原链表: ");

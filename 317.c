@@ -44,7 +44,7 @@ char getTop(Stack *s) {
     return s->data[s->top];
 }
 
-bool recognizePattern() {
+bool recognizePattern(void) {
     Stack s;
     initStack(&s);
     char ch;
@@ -81,7 +81,7 @@ bool recognizePattern() {
     return false;
 }
 
-int main() {
+int main(void) {
     if (recognizePattern()) {
         printf("符合模式\n");
     } else {

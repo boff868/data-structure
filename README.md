@@ -4,6 +4,18 @@ A C programming practice repository for data structures, algorithms, and small l
 
 ## Contents
 
+The repository is a collection of independent executable exercises rather
+than one linked application. The files fall into these learning modules:
+
+| Module | Representative sources |
+|---|---|
+| Searching and sorting | `binarysearch.c`, `mergesort.c`, `quicksort.c` |
+| Recursion | `recursivemax.c`, `recursivesum.c` |
+| Linear structures | `stack.c`, `linked_list_*.c` |
+| Trees and compression | `tree.c`, `trea.c`, `huff.c` |
+| Graph and path finding | `dfs.c`, `maze.c` |
+| Coursework experiments | `experiment*.c`, `week4experiement*.c` |
+
 Representative files:
 
 ```text
@@ -30,6 +42,14 @@ experiment*_*.c                # Larger experiment tasks
 - A terminal environment that can compile and run C programs
 
 ## How to Compile
+
+Compile every standalone exercise into `build/`:
+
+```bash
+make check
+```
+
+GitHub Actions runs this command on every push and pull request.
 
 Compile one source file at a time:
 
