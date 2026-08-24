@@ -47,7 +47,7 @@ void PrintSeqList(SeqList L) {
     printf("\n");
 }
 
-int main() {
+int main(void) {
     int arr1[] = {1, 2, 3, 4, 5};
     SeqList L1;
     InitSeqList(&L1, arr1, 5);

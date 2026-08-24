@@ -104,7 +104,7 @@ void DestroyCircularList(LinkList L) {
     free(L);
 }
 
-int main() {
+int main(void) {
     
     char str1[] = "a1b2c3d4e5f6";
     LinkList L1 = CreateListFromString(str1);

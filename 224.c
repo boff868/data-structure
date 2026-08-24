@@ -105,7 +105,7 @@ void DestroyList(LinkList L) {
 }
 
 
-int main() {
+int main(void) {
     int arrA[] = {1, 3, 5, 7, 9};
     int arrB[] = {2, 4, 6, 8, 10};
     

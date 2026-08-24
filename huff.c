@@ -168,7 +168,7 @@ void calcFreqFile(FILE* fp, char data[], int freq[], int* size) {
     }
 }
 
-void encodeString() {
+void encodeString(void) {
     char inputStr[1000];
     printf("请输入字符串：");
     fgets(inputStr, sizeof(inputStr), stdin);
@@ -193,7 +193,7 @@ void encodeString() {
     printf("\n");
 }
 
-void encodeFile() {
+void encodeFile(void) {
     char filename[256];
     printf("请输入要编码的英文文本文件名：");
     scanf("%s", filename);
@@ -240,7 +240,7 @@ void encodeFile() {
     printf("文件已编码为：%s\n", outFilename);
 }
 
-void decodeFile() {
+void decodeFile(void) {
     char filename[256];
     printf("请输入要解压的.huff文件名：");
     scanf("%s", filename);
@@ -291,7 +291,7 @@ void decodeFile() {
     printf("文件已解压为：%s\n", outFilename);
 }
 
-int main() {
+int main(void) {
     int choice;
     while (1) {
         printf("\n===== 哈夫曼编码实验 =====\n");

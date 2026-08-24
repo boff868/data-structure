@@ -19,7 +19,7 @@ typedef struct Queue {
     QueueNode *rear;
 } Queue;
 
-Queue* createQueue() {
+Queue* createQueue(void) {
     Queue *q = (Queue*)malloc(sizeof(Queue));
     q->front = q->rear = NULL;
     return q;
@@ -65,7 +65,7 @@ int charToIndex(char *s) {
     return atoi(s);
 }
 
-int main() {
+int main(void) {
     int n;
     scanf("%d", &n);
 

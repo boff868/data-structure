@@ -128,7 +128,7 @@ void freeList(Node *head) {
     }
 }
 
-int main() {
+int main(void) {
     srand((unsigned int)time(NULL));
 
     Node *head = createList(N);

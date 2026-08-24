@@ -55,7 +55,7 @@ void TrainArrange(char a[], int n) {
     }
 }
 
-int main() {
+int main(void) {
     int n, i;
     char a[MAXSIZE];
 

@@ -76,7 +76,7 @@ int is_valid_birthday(const char *s) {
     return 1;
 }
 
-int main() {
+int main(void) {
     char birthday[MAX_PATTERN_LEN];
     long pi_len;
     char *pi_digits;

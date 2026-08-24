@@ -13,7 +13,7 @@ int Max(int L[], int n)
         return m;
 }
 
-int main()
+int main(void)
 {
     int L[] = {3, 8, 2, 10, 5};
     int n = sizeof(L) / sizeof(L[0]);

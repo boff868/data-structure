@@ -25,7 +25,7 @@ void printPath(int index) {
     printf("(%d,%d) ", queue[index].x, queue[index].y);
 }
 
-int main() {
+int main(void) {
     int front = 0, rear = 0;
     int found = 0;
     int endIndex = -1;

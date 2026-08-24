@@ -47,7 +47,7 @@ int pop(DblStack *tws, int i, int *x) {
     return 1;
 }
 
-int main() {
+int main(void) {
     DblStack s;
     int x;
 

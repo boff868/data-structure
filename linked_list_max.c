@@ -36,7 +36,7 @@ int findMax(Node *head) {
     return pmax->data;
 }
 
-int main() {
+int main(void) {
     printf("please input the length and all the elements\n ");
     int n;
     scanf("%d", &n);

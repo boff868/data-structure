@@ -58,7 +58,7 @@ void printList(Node *head) {
     printf("\n");
 }
 
-int main() {
+int main(void) {
     printf("please input the length and all the elements and the element to be deleted\n ");
     int n, mink, maxk;
     scanf("%d", &n);
